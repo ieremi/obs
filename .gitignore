@@ -4,7 +4,7 @@
 .obsidian/plugins/grimoire/data.json
 .agents/skills/
 .claude/settings.json
-.grimoire/
+.grimoire
 */.obsidian/workspace.json
 */.obsidian/workspace-mobile.json
 .trash/
