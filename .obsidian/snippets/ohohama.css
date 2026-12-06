@@ -556,6 +556,13 @@ body .grimoire-model-label {
   line-height: 1.4;
 }
 
+/* Grimoire: keep the editor inset symmetric, including when it scrolls. */
+body .grimoire-container--chat-window .grimoire-input {
+  box-sizing: border-box;
+  padding-inline: var(--grimoire-space-2);
+  scrollbar-gutter: stable both-edges;
+}
+
 /* Grimoire: use the two-row toolbar before the actions overflow the composer. */
 @container grimoire-composer (max-width: 320px) {
   body .grimoire-container--chat-window .grimoire-input-toolbar-actions-row {
