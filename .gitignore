@@ -2,6 +2,10 @@
 .obsidian/workspace-mobile.json
 .obsidian/graph.json
 .obsidian/plugins/grimoire/data.json
+.obsidian/plugins/copilot/data.json
+.copilot/model-catalog-cache.json
+copilot/copilot-conversations/
+copilot/skills/
 .agents/skills/
 .claude/settings.json
 .grimoire

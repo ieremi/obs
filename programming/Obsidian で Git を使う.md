@@ -387,3 +387,23 @@ CLAUDE="$HOME/.local/bin/claude"   # nvm の PATH は Obsidian から見えな�
 - [Obsidian：Switch to Obsidian Sync](https://obsidian.md/help/sync/switch)、[Sync settings](https://obsidian.md/help/sync/settings)、[Troubleshoot Obsidian Sync](https://obsidian.md/help/sync/troubleshoot)、[Sync FAQ](https://obsidian.md/help/sync/faq)：Sync とクラウドストレージの併用をすすめないこと、iCloud の外へ移す手順、`.` で始まるファイルが同期されないこと（2026-11-26 確認）
 - 保管庫の場所、`core-plugins.json` の Sync、Obsidian Git の `basePath`、`obs/.git` の参照先：このパソコンで見た（2026-11-26）
 - 設定の項目の名前（Auto commit-and-sync interval など）と、既定のコミットメッセージ「vault backup: {{date}}」：一般的な知識（ウェブでの確認はしていない）。くわしくは [プラグインのドキュメント](https://publish.obsidian.md/git-doc)
+
+## リポジトリの状態（2026-12-06 09:19 JST）
+
+この節を追記する**直前**に、この Linux 環境の `/home/ieremius/prd/src/obs` で確認した状態。記録した後は、このノート自体も未コミットの変更になる。
+
+- ブランチは `master`。追跡先は `origin/master`。
+- ローカルに記録されている `origin/master` より **3 コミット進んでいる**。その時点で、追跡済みファイルの未コミット変更とステージ済み変更はなかった。
+- 未追跡のファイルがある。`.copilot/` のキャッシュ、`.obsidian/plugins/copilot/` の設定、`copilot/` の会話・画像・スキル関連のファイルで、合計 14 件。内容や機密性は点検していない。
+- `origin` は `git@github.com:ieremi/obs.git`。**fetch は行っていない**ため、GitHub 上の現在の状態との差ではなく、最後に取得されたリモート追跡ブランチとの差である。
+- この環境では `.git` は参照ファイルではなく**ディレクトリ**だった。Mac の `~/git/obs.git` を参照する構成とは異なる環境についての観察であり、Mac 側の構成は確認していない。
+
+ローカルにのみある 3 コミット：
+
+| コミット | 内容 |
+| --- | --- |
+| `ecd77f0` | `origin/master` のマージ |
+| `b79daed` | 文房具ブランドのノートを追加 |
+| `c3aa9d4` | fzf で更新日時順に並べる方法をまとめる |
+
+確認のための参照操作だけを行い、fetch・commit・push は行っていない。未追跡ファイルを Git に含めるかどうかも変更していない。
