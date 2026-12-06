@@ -1,9 +1,9 @@
 {
+  "accentColor": "",
+  "cssTheme": "",
   "showRibbon": true,
   "enabledCssSnippets": [
-    "ubuntu-ja",
     "ohohama"
   ],
-  "theme": "obsidian",
-  "accentColor": ""
+  "theme": "moonstone"
 }
