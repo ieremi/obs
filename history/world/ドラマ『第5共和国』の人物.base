@@ -1,0 +1,58 @@
+filters:
+  and:
+    - file.inFolder("people")
+    - file.ext == "md"
+    - ドラマ第5共和国_登場 == true
+properties:
+  ドラマ第5共和国_区分:
+    displayName: 劇中の区分
+  ドラマ第5共和国_俳優:
+    displayName: 演じた俳優
+  ドラマ第5共和国_配役確認:
+    displayName: 配役の確認元
+  ドラマ第5共和国_配役出典:
+    displayName: 配役の出典
+views:
+  - type: table
+    name: 全人物
+    order:
+      - file.name
+      - ドラマ第5共和国_区分
+      - ドラマ第5共和国_俳優
+      - ドラマ第5共和国_配役確認
+      - ドラマ第5共和国_配役出典
+    sort:
+      - property: ドラマ第5共和国_区分
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 10・26事件
+    filters:
+      and:
+        - ドラマ第5共和国_区分 == "10・26事件"
+    order:
+      - file.name
+      - ドラマ第5共和国_俳優
+      - ドラマ第5共和国_配役確認
+      - ドラマ第5共和国_配役出典
+  - type: table
+    name: 新軍部・政権中枢
+    filters:
+      and:
+        - ドラマ第5共和国_区分 == "新軍部・政権中枢"
+    order:
+      - file.name
+      - ドラマ第5共和国_俳優
+      - ドラマ第5共和国_配役確認
+      - ドラマ第5共和国_配役出典
+  - type: table
+    name: 統一民主党創党妨害事件
+    filters:
+      and:
+        - ドラマ第5共和国_区分 == "統一民主党創党妨害事件"
+    order:
+      - file.name
+      - ドラマ第5共和国_俳優
+      - ドラマ第5共和国_配役確認
+      - ドラマ第5共和国_配役出典
