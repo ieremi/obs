@@ -1,0 +1,57 @@
+filters:
+  and:
+    - file.inFolder("geography/world/countries/africa")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: 国名
+  首都:
+    displayName: 首都
+  面積_km2:
+    displayName: 面積（km²）
+  人口_2024:
+    displayName: 人口（2024年、人）
+  GDP_10億米ドル_2024:
+    displayName: 名目GDP（2024年、10億米ドル）
+  ISO3:
+    displayName: ISO3
+views:
+  - type: table
+    name: 全54か国
+    order:
+      - file.name
+      - 首都
+      - 面積_km2
+      - 人口_2024
+      - GDP_10億米ドル_2024
+    sort:
+      - property: 面積_km2
+        direction: DESC
+      - property: 人口_2024
+        direction: ASC
+      - property: GDP_10億米ドル_2024
+        direction: DESC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 人口順
+    order:
+      - file.name
+      - 人口_2024
+      - 面積_km2
+      - GDP_10億米ドル_2024
+      - 首都
+    sort:
+      - property: 人口_2024
+        direction: DESC
+  - type: table
+    name: GDP順
+    order:
+      - file.name
+      - GDP_10億米ドル_2024
+      - 人口_2024
+      - 面積_km2
+      - 首都
+    sort:
+      - property: GDP_10億米ドル_2024
+        direction: DESC
